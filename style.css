@@ -1,0 +1,163 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Top Bar */
+.top-bar {
+  background-color: #333;
+  padding: 10px 0;
+}
+
+.social {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social a {
+  display: flex;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  fill: white;
+  transition: fill 0.3s;
+}
+
+.social a:hover .icon {
+  fill: #f04e3e;
+}
+
+/* Header */
+.header {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f04e3e;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: #f04e3e;
+}
+
+/* Hero */
+.hero {
+  height: 80vh;
+  background-image: url("images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #f04e3e;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* Services */
+.services {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #777;
+  margin: 10px 0 50px;
+}
+
+.service-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.service {
+  width: 200px;
+  height: 200px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
+
+.box1 { background-color: #1abc9c; }
+.box2 { background-color: #e67e22; }
+.box3 { background-color: #3498db; }
+.box4 { background-color: #2ecc71; }
+
+/* Portfolio */
+.portfolio {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.portfolio-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.portfolio-grid img {
+  width: 100%;
+  display: block;
+}
